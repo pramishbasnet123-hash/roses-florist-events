@@ -88,7 +88,7 @@ const onScroll = () => {
       heroInner.style.opacity = String(1 - fade * 0.95);
     }
 
-    if (showcase && showcaseImg) {
+    if (showcase && showcaseImg && window.innerWidth > 780) {
       const rect = showcase.getBoundingClientRect();
       const p = Math.min(Math.max((vh - rect.top) / (vh + rect.height), 0), 1);
       showcaseImg.style.transform = `translateY(${(p - 0.5) * -70}px) scale(${1.24 - p * 0.14})`;
